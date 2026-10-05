@@ -1,9 +1,29 @@
 ﻿@model APPDEV.Models.MemberModel3.SamanthaModel
 
-<div class="text-center">
-    <h2>Member Information</h2>
+<style>
+    body {
+        background-image: url('/images/BackgroundSamantha.png');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+    }
 
-    <p><strong>Full Name:</strong> @Model.FullName</p>
-    <p><strong>Age:</strong> @Model.Age</p>
-    <p><strong>Birthday:</strong> @Model.Birthday</p>
+    footer {
+        background-color: white;
+    }
+</style>
+
+<div class="row align-items-center">
+    <div class="col-md-6 text-center">
+        <h2>Member Information</h2>
+
+        <p><strong>Full Name:</strong> @Model.FullName</p>
+        <p><strong>Age:</strong> @Model.Age</p>
+        <p><strong>Birthday:</strong> @Model.Birthday</p>
+    </div>
+
+    <div class="col-md-6 text-center">
+        <img src="~/images/SamanthaImage.jpg" alt="Samantha" class="square" style="width: 250px; height: 250px; object-fit: cover;" />
+    </div>
 </div>
