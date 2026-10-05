@@ -1,6 +1,41 @@
 ﻿@model APPDEV.Models.MemberModel3.SamanthaModel
 
+<style>
+    body {
+        background-image: url('/images/BackgroundSamantha.png');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+    }
 
+    footer.footer {
+        background-color: #022C6E;
+    }
+
+        footer.footer,
+        footer.footer.text-muted,
+        footer.footer a {
+            color: #FAFCFF !important;
+        }
+
+    .navbar {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .nav-link[href$="/Home/Member3"] {
+        color: #FAFCFF !important;
+        border-radius: 0;
+        transition: color 0.2s, background-color 0.2s;
+        background-color: #022C6E;
+    }
+
+        .nav-link[href$="/Home/Member3"]:hover {
+            color: #010914 !important;
+            background-color: #8DB2EB;
+        }
+</style>
 
 <div class="row align-items-center">
     <div class="col-md-6 text-center">
