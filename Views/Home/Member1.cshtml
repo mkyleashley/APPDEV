@@ -1,0 +1,91 @@
+﻿@model APPDEV.Models.MemberModel1.RyzaModel
+
+@{
+    ViewData["Title"] = "Ryza's Profile";
+}
+
+<div class="checkered-banner"></div>
+
+<div class="container my-4">
+    <div class="d-flex justify-content-between align-items-center mb-3 pb-2 border-bottom">
+        <h1 class="script-title mb-0">@Model.FullName</h1>
+        <span class="badge bg-danger-subtle text-danger border px-3 py-2 rounded-pill">ad astra per aspera✨</span>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-5 col-lg-4">
+            <div class="id-badge-card p-3 text-center mt-3">
+                <div class="badge-clip"></div>
+                
+                <div class="photo-frame mb-3 overflow-hidden">
+                     <img src="~/images/ryza.jpg" alt="Ryza's Profile Photo" class="img-fluid h-100 w-100 object-fit-cover rounded-3" />
+                </div>
+
+                <span class="badge bg-success-subtle text-success border mb-2 px-3 py-1 rounded-pill">COMPUTER SCIENCE</span>
+                
+                <h5 class="fw-bold mb-1">@Model.FullName</h5>
+                <p class="text-muted small mb-2">PUP-Manila Student</p>
+
+                <div class="dashed-line"></div>
+
+                <div class="text-start px-2 small">
+                    <p class="mb-2"><strong>AGE:</strong> @Model.Age</p>
+                    <p class="mb-2"><strong>BIRTHDAY:</strong> @Model.Birthday</p>
+                    <p class="mb-0"><strong>LOCATION:</strong> Malabon City, Metro Manila, PH</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-7 col-lg-8">
+            <div class="pastel-box-pink p-3 mb-4">
+                <p class="mb-0 text-dark" style="font-size: 0.95rem;">
+                    I am a student from the Polytechnic University of the Philippines, currently taking up a <strong>Bachelor of Science in Computer Science.</strong> I’m someone who is still figuring things out, learning from every experience, and trying to improve a little every day.
+                </p>
+            </div>
+
+            <div class="mb-4">
+                <h6 class="fw-bold text-uppercase text-secondary mb-2" style="font-size: 0.8rem;">HOBBIES & INTERESTS</h6>
+                <div class="d-flex flex-wrap gap-2">
+                    <span class="pill-badge">Listening to music</span>
+                    <span class="pill-badge">Exploring new places</span>
+                    <span class="pill-badge">Taking care of pets</span>
+                    <span class="pill-badge">Scrolling through TikTok</span>
+                    <span class="pill-badge">Sleeping and resting</span>
+                    <span class="pill-badge">Photography</span>
+                    <span class="pill-badge">Going on spontaneous trips</span>
+                </div>
+            </div>
+
+            <div class="dashed-line"></div>
+
+            <div class="row g-3 mb-4">
+                <div class="col-sm-6">
+                    <div class="pastel-box-green p-3 h-100">
+                        <h6 class="fw-bold text-success mb-2">EDUCATION</h6>
+                        <p class="mb-1 fw-semibold small">Polytechnic University of the Philippines</p>
+                        <p class="text-muted mb-0 small">BS Computer Science (Present)</p>
+                    </div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="pastel-box-green p-3 h-100">
+                        <h6 class="fw-bold text-success mb-2">GOALS</h6>
+                        <p class="mb-1 fw-semibold small">To be better at what I do..</p>
+                        <p class="text-muted mb-0 small">To keep learning, and gain new experiences as well.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h6 class="fw-bold text-uppercase text-secondary mb-2" style="font-size: 0.8rem;">ON REPEAT ARTISTS</h6>
+                <div class="d-flex flex-wrap gap-2">
+                    <span class="pill-badge-yellow">The Ridleys</span>
+                    <span class="pill-badge-yellow">Syd Harthae</span>
+                    <span class="pill-badge-yellow">Olivia Rodrigo</span>
+                    <span class="pill-badge-yellow">Shirebound</span>
+                    <span class="pill-badge-yellow">Over October</span>
+                    <span class="pill-badge-yellow">Arthur Nery</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
