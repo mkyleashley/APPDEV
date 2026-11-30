@@ -1,7 +1,7 @@
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllersWithViews();
-Console.WriteLine("Hello, I'm Kyle!");
+Console.WriteLine("Hello, I'm Kyle Ashley!");
 
 var app = builder.Build();
 
