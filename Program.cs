@@ -2,7 +2,6 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllersWithViews();
 Console.WriteLine("Hello, I'm Ryza!");
-
 Console.WriteLine("Hello, I'm Sam!");
 Console.WriteLine("Hello, I'm Kyle Ashley!");
 
