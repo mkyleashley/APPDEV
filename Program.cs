@@ -1,6 +1,11 @@
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllersWithViews();
+<<<<<<< HEAD
+=======
+Console.WriteLine("Hello, I'm Ryza!");
+Console.WriteLine("Hello, I'm Sam!");
+>>>>>>> 2172f62595a67bca1441413f93859cd87235c3c2
 Console.WriteLine("Hello, I'm Kyle Ashley!");
 
 var app = builder.Build();
