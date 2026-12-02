@@ -8,12 +8,8 @@
 		<ImplicitUsings>enable</ImplicitUsings>
 	</PropertyGroup>
 
-<<<<<<< HEAD
-</Project>
-=======
-  <ItemGroup>
-    <Folder Include="wwwroot\images\" />
-  </ItemGroup>
+	<ItemGroup>
+		<Folder Include="wwwroot\images\" />
+	</ItemGroup>
 
 </Project>
->>>>>>> 2172f62595a67bca1441413f93859cd87235c3c2
